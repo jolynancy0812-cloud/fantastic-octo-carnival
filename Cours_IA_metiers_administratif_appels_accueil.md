@@ -1,438 +1,280 @@
-# Cours : Utiliser l'IA au quotidien dans les métiers administratifs, de centre d'appels et d'accueil
+# L'IA pour les métiers de contact — Le guide malin
+### Agent administratif · Téléconseiller · Agent d'accueil
 
-**Public visé :** agents administratifs, téléconseillers, agents d'accueil
-**Niveau :** débutant à intermédiaire
-**Durée estimée :** 6 h (3 modules de 2 h)
-**Objectif général :** savoir utiliser un assistant IA (type ChatGPT, Mistral, Copilot…) de manière efficace, sûre et professionnelle dans son travail quotidien.
-
-## Objectifs pédagogiques
-
-À la fin de ce cours, l'apprenant sera capable de :
-
-1. Rédiger des prompts efficaces en suivant la procédure en 4 étapes : **Rôle, Contexte, Tâche, Format**.
-2. Utiliser l'IA pour rédiger, reformuler, résumer et corriger des textes professionnels.
-3. Préparer et dérouler des appels clients avec l'aide de l'IA.
-4. Automatiser les tâches répétitives (modèles de courriers, comptes rendus, FAQ).
-5. Identifier les limites de l'IA et appliquer les règles de confidentialité et de vérification.
+**Durée :** environ 3 h · **Matériel :** un ordinateur avec accès à un assistant IA (ChatGPT, Mistral, Copilot…) · **Prérequis :** aucun
 
 ---
 
-## Module 0 — Les bases (45 min)
+## Avant de commencer : l'IA, c'est qui au juste ?
 
-### 0.1 Qu'est-ce qu'un assistant IA ?
+Imaginez un **nouveau stagiaire** qui vient d'arriver :
 
-Un assistant IA générative produit du **texte** à partir d'une consigne (le **prompt**). Ce n'est ni un moteur de recherche, ni une base de données : il **génère** des réponses, qui peuvent contenir des erreurs (on appelle cela des « hallucinations »).
+- Il écrit **très** vite, très bien, et ne se plaint jamais.
+- Il a lu des milliers de livres, mais il **ne connaît pas votre bureau**, vos dossiers ni vos clients.
+- Et comme tout stagiaire : **il peut se tromper avec beaucoup d'assurance.**
 
-**À retenir :**
+Vous ne confiez pas votre travail à un stagiaire sans lui expliquer la mission ? Pareil avec l'IA. Tout ce cours tient en une idée :
 
-- L'IA est un **assistant**, pas un décideur. Vous restez responsable de ce que vous envoyez.
-- L'IA ne connaît pas vos dossiers internes, sauf si vous lui fournissez les informations.
-- Ne jamais saisir de données personnelles ou confidentielles (noms de clients réels, numéros de sécurité sociale, IBAN, mots de passe) dans un outil IA non autorisé par votre organisation.
+> **Bien parler à l'IA = bien décrire le job.** Il y a 4 choses à dire, toujours dans le même ordre. C'est la recette R.C.T.F., et c'est le cœur de ce guide.
 
-### 0.2 La procédure de rédaction d'un prompt en 4 étapes : R.C.T.F.
+**Les 3 vérités à ne jamais oublier :**
 
-Toujours rédiger son prompt dans cet ordre :
+1. L'IA **invente parfois** (des noms, des dates, des règles). On vérifie toujours.
+2. L'IA **ne connaît pas vos dossiers** : il faut tout lui raconter.
+3. **Vous signez, vous répondez.** L'IA propose, vous décidez.
 
-| Étape | Élément | Ce qu'on fait | Exemple |
-| 1 | **Rôle** | Dire à l'IA qui elle doit être | « Tu es agent d'accueil. » |
-| 2 | **Contexte** | Préciser la situation et le ton | « Un visiteur attend depuis 30 minutes sans rendez-vous. Ton : courtois et rassurant. » |
-| 3 | **Tâche** | Dire à l'IA quoi faire exactement | « Rédige un message pour l'annoncer au visiteur et lui proposer une alternative. » |
-| 4 | **Format** | Indiquer la forme et la longueur | « Un texte de 3 phrases maximum, prêt à dire à voix haute. » (forme : e-mail, liste, tableau, texte oral…) |
+---
 
-**Exemple faible :** « Écris un courrier. » — aucune des 4 étapes n'est présente.
+## Chapitre 1 — La recette R.C.T.F. (10 min)
 
-**Exemple fort (les 4 étapes dans l'ordre) :**
+Quand vous voulez quelque chose de l'IA, dites-lui 4 choses, dans cet ordre :
 
+| Étape | Question | Exemple |
+| 1. **Rôle** | « Tu es qui ? » | « Tu es agent d'accueil. » |
+| 2. **Contexte** | « Qu'est-ce qui se passe ? Quel ton ? » | « Un visiteur attend depuis 30 minutes sans rendez-vous. Ton : courtois et rassurant. » |
+| 3. **Tâche** | « Fais quoi, exactement ? » | « Rédige un message pour l'informer et lui proposer une alternative. » |
+| 4. **Format** | « Ça ressemble à quoi ? C'est long comment ? » | « 3 phrases maximum, prêt à dire à voix haute. » |
+
+### Le test du café ☕
+
+Vous ne dites pas « Un café. » au serveur. Vous dites : « Un **expresso** *(format)*, **bien serré** *(contexte/ton)*, **à emporter** *(tâche précise)*. » Avec l'IA, c'est pareil — sauf que le café arrive en 3 secondes et qu'il peut avoir un drôle de goût si vous n'avez rien précisé. **Goûtez toujours avant de servir.**
+
+### Avant / Après
+
+❌ **Avant :** « Écris un courrier. »
+→ Résultat : un texte générique, froid, inutilisable.
+
+✅ **Après (R.C.T.F.) :**
 > **1. Rôle :** Tu es agent administratif dans le service petite enfance d'une mairie.
-> **2. Contexte :** Un citoyen a demandé l'inscription de son enfant à la crèche ; sa demande est refusée faute de places. Le ton doit être empathique mais formel.
-> **3. Tâche :** Rédige le courrier de réponse qui annonce le refus, explique la raison et propose un rendez-vous pour étudier les alternatives.
-> **4. Format :** Un courrier de 150 mots maximum, avec objet, formule d'appel et formule de politesse.
+> **2. Contexte :** Un parent a demandé une place en crèche ; c'est refusé, il n'y a plus de places. Ton : empathique mais formel.
+> **3. Tâche :** Rédige le courrier qui annonce le refus, l'explique et propose un rendez-vous pour voir les alternatives.
+> **4. Format :** 150 mots maximum, avec objet et formule de politesse.
 
-### 0.3 Les 5 usages clés pour ces métiers
+→ Résultat : un brouillon à 90 % bon, que vous relisez et signez.
 
-1. **Rédiger** : courriers, e-mails, réponses types.
-2. **Reformuler** : simplifier, professionnaliser, adapter le ton.
-3. **Résumer** : condenser un dossier, une réclamation, une réunion.
-4. **Structurer** : tris, check-lists, procédures, FAQ.
-5. **Simuler** : jouer le rôle d'un client difficile pour s'entraîner.
+### À vous de jouer ✏️ (Exercice 1 — 5 min)
 
-### 0.4 Exercice d'échauffement — Module 0 (15 min)
+Ce prompt est trop vague : « Résume cette réclamation. »
 
-**Exercice 0.1 — Reconstruire le prompt**
+Réécrivez-le avec les 4 étapes : **Rôle** (assistant du service client) · **Contexte** (une réclamation à traiter ce matin ; ton neutre et factuel) · **Tâche** (résumer le problème, la demande du client, l'urgence) · **Format** (3 puces courtes).
 
-Le prompt suivant est trop vague : « Fais un résumé de cette réclamation. »
+**💡 Corrigé 1 :**
+> **1. Rôle :** Tu es l'assistant du service client.
+> **2. Contexte :** Je dois traiter ce matin une réclamation d'un client mécontent. Ton : neutre et factuel.
+> **3. Tâche :** Résume le problème, la demande exacte du client et le niveau d'urgence.
+> **4. Format :** 3 puces courtes.
 
-Réécrivez-le en suivant les 4 étapes R.C.T.F. : rôle (assistant du service client), contexte (une réclamation d'un client mécontent à traiter ce matin ; ton neutre et factuel), tâche (résumer le problème, la demande du client et l'urgence), format (3 puces courtes).
-
-### Corrigé — Module 0
-
-**Corrigé 0.1 (exemple de bonne réponse, étape par étape) :**
-
-> **1. Rôle :** Tu es l'assistant du service client d'une entreprise.
-> **2. Contexte :** Je dois traiter ce matin une réclamation d'un client mécontent. Le ton de mon analyse doit être neutre et factuel.
-> **3. Tâche :** À partir du texte que je te donne, résume le problème, la demande exacte du client et le niveau d'urgence.
-> **4. Format :** Une liste de 3 puces courtes.
-
-**Critères d'évaluation :** les 4 étapes présentes, dans l'ordre ; le contexte contient bien la situation ET le ton ; le format précise la forme (liste) et la longueur (3 puces courtes).
+*On se dit bravo. Passons à la pratique réelle.* 👏
 
 ---
 
-## Module 1 — L'IA pour l'agent administratif (2 h)
+## Chapitre 2 — Agent administratif 🗂️
 
-### 1.1 Cas d'usage principaux
+### Mission 1 · Le courrier de 9h03
 
-| Tâche | Apport de l'IA | Vigilance |
-| Rédiger un courrier / e-mail | Gain de temps, ton maîtrisé | Vérifier les noms, dates, références |
-| Reformuler en langage clair | Compréhension par l'usager | Ne pas dénaturer le contenu juridique |
-| Résumer un long dossier | Lecture rapide avant traitement | Contrôler que rien d'essentiel ne manque |
-| Créer des réponses types | Bibliothèque réutilisable | Faire valider par le responsable |
-| Préparer un compte rendu de réunion | Structuration automatique | Anonymiser les intervenants si besoin |
-| Classer / trier (catégoriser des demandes) | Cohérence du classement | Recouper avec la nomenclature officielle |
+**Lundi, 9h03.** Trois e-mails attendent une réponse. Voici votre arme secrète :
 
-### 1.2 Démonstration guidée (à faire en direct)
+> **1. Rôle :** Tu es assistant du service client d'un e-commerçant.
+> **2. Contexte :** Le client M. Martin est mécontent : sa commande n° 45231 est arrivée avec 8 jours de retard. Ton : sincèrement désolé mais pro, sans en faire des tonnes.
+> **3. Tâche :** Rédige l'e-mail qui s'excuse, annonce une nouvelle livraison sous 48 h et offre un bon de réduction de 10 %.
+> **4. Format :** e-mail de 100 mots maximum, avec objet.
 
-**Scénario :** vous recevez une réclamation confuse de 3 paragraphes. Rédigez le prompt avec la classe en suivant les 4 étapes :
+**L'astuce en or :** le ton se règle comme une radio. Vous n'aimez pas le résultat ? Dites simplement : *« Rends-le plus chaleureux »* ou *« Plus court »*. C'est de la retouche, pas de la réécriture.
 
-> **1. Rôle :** Tu es un assistant du service administratif.
-> **2. Contexte :** Je viens de recevoir une réclamation de 3 paragraphes, rédigée de façon confuse, que je dois traiter aujourd'hui. Ton attendu : d'abord neutre pour l'analyse, puis courtois pour la réponse.
-> **3. Tâche :** Résume d'abord cette réclamation en 3 points (le problème, ce que le client demande, le degré d'urgence perçu). Ensuite, propose un projet de réponse.
-> **4. Format :** L'analyse en 3 puces ; la réponse en 120 mots maximum.
+### Mission 2 · Le dossier de 6 pages en 3 lignes
 
-**Point pédagogique :** la tâche (étape 3) demande *d'abord* l'analyse, *ensuite* la rédaction. On obtient un travail en deux étapes, plus fiable. Le ton (étape 2) est annoncé dès le contexte.
+Copiez le texte du dossier dans l'IA (après avoir **anonymisé** : « M. X » au lieu du vrai nom !) :
 
-### 1.3 Exercices — Module 1
+> **1. Rôle :** Tu es l'assistant du service consommateurs.
+> **2. Contexte :** Je dois reprendre un dossier client avant traitement. Ton : neutre et factuel.
+> **3. Tâche :** Résume en 3 puces : les faits, ce que le client demande, les risques. Puis dis si la priorité est faible, moyenne ou élevée, en une phrase.
+> **4. Format :** 3 puces + 1 phrase.
 
-**Exercice 1.1 — Le prompt raté (15 min)**
+**⚠️ Check de sécurité :** relisez le résumé avec le dossier à côté. L'IA oublie parfois un détail important (une date, un montant). C'est vous qui avez les yeux.
 
-Voici un prompt trop vague : « Écris une lettre pour un retard de livraison. »
+### Mission 3 · La réponse type qu'on garde pour toujours
 
-Réécrivez-le en appliquant les 4 étapes R.C.T.F. :
+Certaines demandes reviennent sans arrêt (doublons d'actes de naissance, justificatifs manquants…). Créez une réponse **modèle** avec des trous :
 
-- **Rôle :** assistant du service client d'un e-commerçant.
-- **Contexte :** client M. Martin mécontent, commande n° 45231 livrée avec 8 jours de retard ; ton apologétique mais professionnel, sans excès.
-- **Tâche :** rédiger l'e-mail qui s'excuse, annonce un nouvel envoi sous 48 h et propose un bon de réduction de 10 %.
-- **Format :** un e-mail de 100 mots maximum, avec objet.
+> **1. Rôle :** Tu es assistant du service état civil d'une mairie.
+> **2. Contexte :** Réponses aux demandes de duplication d'acte de naissance. Ton : formel et courtois. Deux cas possibles : dossier complet / pièces manquantes.
+> **3. Tâche :** Rédige un modèle de réponse avec des zones à remplir entre crochets : [NOM], [DATE], [PIÈCES MANQUANTES], etc.
+> **4. Format :** un courrier type avec objet, les 2 variantes bien séparées.
 
-**Exercice 1.2 — Résumer un dossier (15 min)**
+Enregistrez le résultat. La prochaine fois, vous remplissez les crochets en 30 secondes. **C'est ça, travailler avec l'IA : on fait l'effort une fois, on en profite cent fois.**
 
-On vous donne ce texte (à copier dans l'IA) :
+### À vous de jouer ✏️ (Exercices 2 à 4)
 
-> « Monsieur Dupont a contacté le service à trois reprises ce mois-ci. Le 3, il signalait une erreur de prélèvement de 45,90 € suite à un double abonnement. Le 12, il indiquait que le remboursement promis sous 15 jours n'était pas arrivé. Le 25, il a exprimé son intention de saisir le médiateur si la situation n'était pas régularisée. Le dossier de remboursement a été validé le 20 mais bloqué en comptabilité pour vérification de RIB. Monsieur Dupont a également mentionné un problème de facturation sur les mois de janvier et février. »
+**Exercice 2 — Le traducteur de jargon (5 min).** Cette phrase officielle donne mal à la tête : « Il ressort des éléments versés au dossier que la demande introduite par le requérant est susceptible d'être accueillie favorablement sous réserve de la production des justificatifs requis. » Faites-la traduire en français simple, sans perdre le sens.
 
-Rédigez votre prompt en 4 étapes : **Rôle** (assistant du service consommateurs), **Contexte** (dossier client à reprendre avant traitement, réclamation en cours ; ton neutre et factuel), **Tâche** (résumer en 3 puces : faits, demandes du client, risques — puis classer le dossier par priorité en justifiant en une phrase), **Format** (3 puces + 1 phrase de priorité). Comparez le résultat avec votre propre lecture. Que manque-t-il éventuellement ?
+**Exercice 3 — Le mini-kit (10 min).** Préparez 3 prompts R.C.T.F. pour VOS tâches de la semaine : un courrier, un résumé, une liste à cocher. Testez-les pour de vrai.
 
-**Exercice 1.3 — Créer une réponse type réutilisable (20 min)**
+**Exercice 4 — Le tri (5 min).** Donnez à l'IA 5 demandes de citoyens et demandez : « Classe-les en 3 colonnes : urgent / cette semaine / quand on peut. »
 
-Rédigez le prompt en 4 étapes pour créer un modèle de réponse aux demandes de duplication d'acte de naissance (service état civil) :
+**💡 Corrigés :**
 
-- **Rôle :** assistant du service état civil d'une mairie.
-- **Contexte :** réponses aux citoyens qui demandent la duplication d'un acte de naissance ; ton formel et courtois ; il faut prévoir 2 situations : dossier complet / pièces manquantes.
-- **Tâche :** rédiger un modèle de réponse avec des **zones variables entre crochets** ([NOM], [DATE_DEMANDE], [PIÈCES_MANQUANTES], etc.) et les 2 variantes.
-- **Format :** un courrier type avec objet, 2 variantes clairement séparées.
-
-**Exercice 1.4 — Traduire le jargon (15 min)**
-
-On vous donne cette phrase officielle : « Il ressort des éléments versés au dossier que la demande introduite par le requérant est susceptible d'être accueillie favorablement sous réserve de la production des justificatifs requis. »
-
-Rédigez le prompt en 4 étapes : **Rôle** (assistant spécialisé en écriture simple), **Contexte** (phrase officielle destinée à un citoyen non-juriste ; ton accessible et respectueux), **Tâche** (reformuler sans perdre le sens), **Format** (2 phrases simples, vocabulaire de niveau collège).
-
-**Exercice 1.5 — Mini-projet (25 min)**
-
-Construisez votre **kit de démarrage IA** : 3 prompts prêts à l'emploi pour votre poste (un courrier, un résumé, une procédure/check-list), chacun rédigé en 4 étapes R.C.T.F. Testez-les, ajustez-les, notez la version finale sur une fiche.
-
-### Corrigés — Module 1
-
-**Corrigé 1.1 (exemple de bonne réponse, étape par étape) :**
-
-> **1. Rôle :** Tu es un assistant du service client d'un e-commerçant.
-> **2. Contexte :** Le client M. Martin est mécontent : sa commande n° 45231 a été livrée avec 8 jours de retard. Le ton doit être sincèrement apologétique mais professionnel, sans excès.
-> **3. Tâche :** Rédige un e-mail qui présente nos excuses, annonce un nouvel envoi sous 48 h et propose un geste commercial : un bon de réduction de 10 %.
-> **4. Format :** Un e-mail de 100 mots maximum, avec l'objet.
-
-**Critères :** les 4 étapes présentes et dans l'ordre ; le ton figure dans le contexte ; la forme (e-mail) et la longueur (100 mots) dans le format.
-
-**Corrigé 1.2 (réponse attendue, à titre indicatif) :**
-
-- **Faits :** erreur de prélèvement de 45,90 € signalée le 3 ; remboursement validé le 20 mais bloqué en comptabilité (vérification de RIB) ; incident de facturation évoqué sur janvier–février.
-- **Demandes du client :** remboursement effectif du trop-perçu et régularisation des factures.
-- **Risques :** intention annoncée de saisir le médiateur → risque de réclamation formelle. **Priorité : élevée** (menace de médiation + dossier en attente + incident récurrent).
-- *Ce qui peut manquer dans le résumé IA : le détail des mois de facturation concernés (janvier/février) et la date butoir des 15 jours annoncés au client — à toujours vérifier.*
-
-**Corrigé 1.3 (exemple de réponse type obtenue) :**
-
-> **Objet :** Votre demande d'acte de naissance — réponse
-> Madame, Monsieur,
-> Nous avons bien reçu votre demande de duplication d'acte de naissance enregistrée le [DATE_DEMANDE].
-> **[Variante A — dossier complet]** Votre dossier est complet. L'acte vous sera adressé sous [DELAI] jours à l'adresse indiquée.
-> **[Variante B — pièces manquantes]** Votre dossier est incomplet. Merci de nous transmettre : [PIÈCES_MANQUANTES]. Dès réception, l'acte sera délivré sous [DELAI] jours.
-> Nous restons à votre disposition.
-> [SIGNATURE]
-
-**Critères :** zones variables claires, 2 variantes, ton formel, pas de données réelles.
-
-**Corrigé 1.4 (exemple de reformulation) :**
-
-« D'après les documents de votre dossier, votre demande a de bonnes chances d'être acceptée, à condition de nous envoyer les justificatifs demandés. »
-
-**Critères :** sens conservé, vocabulaire simple, aucune information ajoutée.
-
-**Corrigé 1.5 :** pas de corrigé unique — évaluation sur grille : chaque prompt suit les 4 étapes R.C.T.F. dans l'ordre / testé réellement / résultat exploitable sans retouche lourde / aucune donnée personnelle saisie.
+- **Corrigé 2 :** « D'après les documents de votre dossier, votre demande a de bonnes chances d'être acceptée, à condition de nous envoyer les justificatifs demandés. » *(Même sens, zéro mal de tête.)*
+- **Corrigé 3 :** chaque prompt doit avoir les 4 étapes dans l'ordre, un ton précis dans le contexte, une forme et une longueur dans le format.
+- **Corrigé 4 :** vérifiez que rien d'urgent n'a été mis « quand on peut ». L'IA trie, vous validez.
 
 ---
 
-## Module 2 — L'IA pour l'agent en centre d'appels (2 h)
+## Chapitre 3 — Téléconseiller 🎧
 
-### 2.1 Cas d'usage principaux
+### Mission 1 · S'entraîner sans risquer de froisser un vrai client
 
-| Tâche | Apport de l'IA | Vigilance |
-| Préparer un script d'appel | Structure accroche → besoin → offre → conclusion | Adapté à votre trame officielle |
-| Jouer un client difficile (simulation) | Entraînement sans risque | Faire varier les scénarios |
-| Reformuler un discours client | Reformulation active, empathie | Garder le sens exact |
-| Rédiger la synthèse de l'appel dans le CRM | Gain de temps entre deux appels | Vérifier avant enregistrement |
-| Répondre à une réclamation écrite | Réponse structurée et posée | Respecter la politique de l'entreprise |
-| Créer des fiches réflexes / FAQ | Base de connaissances vivante | Validée par le management |
+La supercherie géniale : **l'IA peut jouer le client pénible**, autant de fois que vous voulez, gratuitement, et sans qu'un vrai client raccroche.
 
-### 2.2 Démonstration guidée : l'IA comme partenaire d'entraînement
+> **1. Rôle :** Tu joues un client mécontent qui appelle un opérateur mobile.
+> **2. Contexte :** Sa facture a doublé à cause d'un dépassement de forfait qu'il conteste. Il est énervé mais pas insultant. Il peut se calmer si je gère bien, ou s'énerver plus si je suis flou.
+> **3. Tâche :** Joue le client, une réplique à la fois : attends ma réponse avant de continuer. À la fin, débriefe-moi : 3 points forts, 3 trucs à améliorer.
+> **4. Format :** répliques de 2–3 phrases ; le débrief en 2 listes de 3 puces.
 
-Le prompt « simulateur de client », construit avec les 4 étapes :
+Essayez. Puis rejouez. Puis encore. C'est la salle de sport de la relation client : **pas de douleur, que du progrès.** 💪
 
-> **1. Rôle :** Tu vas jouer le rôle d'un client mécontent qui appelle un service client de téléphonie mobile.
-> **2. Contexte :** Ta facture a doublé suite à un dépassement de forfait que tu contestes. Tu es irrité mais pas injurieux. Tu peux te calmer si je gère bien la situation, ou t'aggraver si je suis flou.
-> **3. Tâche :** Joue le client tour par tour : attends ma réponse à chaque échange avant de réagir de façon réaliste. À la fin de la conversation, donne-moi un débrief avec 3 points forts et 3 axes d'amélioration.
-> **4. Format :** Une réplique courte de client à chaque tour (2–3 phrases) ; le débrief final sous forme de 2 listes de 3 puces.
+### Mission 2 · La phrase qui désamorce
 
-**Pourquoi ce prompt fonctionne :** chaque étape R.C.T.F. est présente — le rôle (client), le contexte (facture doublée + règles d'humeur), la tâche (jeu de rôle tour par tour + débrief), le format (répliques courtes, débrief en 2 listes).
+Un client dit : « C'est la TROISIÈME fois que j'appelle pour le même problème ! »
+La recette de la réponse qui marche, en 3 temps : **l'émotion → le besoin → la solution.**
 
-### 2.3 Exercices — Module 2
+> **1. Rôle :** Tu es formateur en communication client.
+> **2. Contexte :** Un client frustré répète qu'il appelle pour la troisième fois. Ton : chaleureux.
+> **3. Tâche :** Reformule sa phrase : reconnais d'abord l'émotion, reformule le besoin, termine par une action concrète.
+> **4. Format :** une réponse de 2 phrases, prête à dire à l'oral.
 
-**Exercice 2.1 — Compléter le script (15 min)**
+**💡 Résultat type :** « Je comprends votre agacement : c'est la troisième fois que vous nous contactez. Laissez-moi vérifier ce qui a déjà été fait pour ne pas repartir de zéro. »
 
-Rédigez le prompt en 4 étapes pour obtenir 3 variantes d'accroche pour un client **en colère**, à insérer ici :
+### Mission 3 · La fiche CRM en 30 secondes
 
-> « [ACCROCHE] — Je m'appelle [Prénom], je suis conseiller chez [Entreprise]. Pouvez-vous me confirmer vos nom et prénom ? … Comment puis-je vous aider aujourd'hui ? »
+Après l'appel, au lieu de taper 5 minutes dans le CRM, dites à l'IA :
 
-- **Rôle :** formateur en relation client.
-- **Contexte :** accueil téléphonique d'un client qui appelle pour la troisième fois sur le même problème et est en colère ; ton posé et rassurant, sans promesse irréaliste.
-- **Tâche :** proposer 3 variantes d'accroche à dire en début d'appel.
-- **Format :** 3 phrases courtes numérotées (une par variante), prononçables à l'oral en moins de 10 secondes chacune.
+> **1. Rôle :** Tu es assistant de rédaction CRM.
+> **2. Contexte :** Voici mon compte rendu dicté à la va-vite après un appel. Ton : factuel.
+> **3. Tâche :** Range ça en 4 lignes : Motif / Actions réalisées / Engagement pris / Prochaine étape avec échéance.
+> **4. Format :** 4 lignes avec intitulés en gras, 5 lignes maximum.
 
-**Exercice 2.2 — Simulation d'appel (30 min)**
+**⚠️ Check :** la référence d'incident et les horaires de rappel annoncés doivent coller à ce que vous avez VRAIMENT dit au client.
 
-Utilisez le prompt simulateur corrigé (2.2). Déroulez l'appel en 5 à 8 échanges. Puis demandez le débrief. Refaites un tour en corrigeant un des axes d'amélioration pointés.
+### À vous de jouer ✏️ (Exercices 5 à 7)
 
-**Exercice 2.3 — Reformulation empathique (15 min)**
+**Exercice 5 — Le simulateur (10 min).** Lancez le prompt « client simulateur ». Tenez 5 à 8 échanges. Lisez le débrief. Rejouez une fois en corrigeant UN point du débrief.
 
-Rédigez un prompt en 4 étapes (**Rôle** : formateur en communication ; **Contexte** : phrases de clients frustrés à traiter avec empathie, ton chaleureux ; **Tâche** : reformuler chaque phrase selon la technique « reconnaître l'émotion + reformuler le besoin + ouvrir vers la solution » ; **Format** : une reformulation par phrase, numérotées) pour ces 3 phrases :
+**Exercice 6 — L'accroche (5 min).** Faites créer 3 phrases d'accueil pour un client déjà en colère, à dire en moins de 10 secondes.
 
-1. « C'est la troisième fois que j'appelle pour le même problème ! »
-2. « Votre application ne marche jamais, c'est du n'importe quoi. »
-3. « On m'a promis un rappel hier, personne n'a appelé. »
+**Exercice 7 — Le décodeur (5 min).** Traduisez en phrases empathiques : « Votre application ne marche jamais, c'est du n'importe quoi. » et « On m'a promis un rappel hier, personne n'a appelé. »
 
-**Exercice 2.4 — Synthèse CRM (15 min)**
+**💡 Corrigés :**
 
-Rédigez le prompt en 4 étapes : **Rôle** (assistant de rédaction CRM), **Contexte** (compte rendu brut dicté après un appel, à enregistrer dans le CRM ; ton factuel), **Tâche** (résumer en : Motif / Actions réalisées / Engagement pris / Prochaine étape + échéance), **Format** (4 lignes avec intitulés, 5 lignes maximum). Texte source :
-
-> « euh donc client appelle pour box qui déco en permanence le soir, j'ai fait redémarrer la box, refait diagnostic, rien, j'ai ouvert incident technique réf 88214, relance prévue sous 72h, client veut être rappelé après 18h car travail dans la journée, il est très énervé, troisième appel cette semaine »
-
-**Exercice 2.5 — Mini-projet : fiche réflexe (25 min)**
-
-Rédigez le prompt en 4 étapes (**Rôle** : assistant du centre d'appels ; **Contexte** : fiche à l'usage des conseillers face à une demande de geste commercial, ton opérationnel ; **Tâche** : créer une fiche avec critères d'éligibilité à paramétrer, phrase d'annonce, alternatives au geste, phrases à éviter ; **Format** : une page, avec titres et listes à puces). Faites valider le résultat par le management avant diffusion.
-
-### Corrigés — Module 2
-
-**Corrigé 2.1 (exemples d'accroches pour client en colère) :**
-
-1. « Bonjour, je comprends que vous nous appeliez à nouveau et je vais faire en sorte que cette fois nous trouvions une solution. »
-2. « Bonjour, merci de votre patience malgré ce problème qui traîne. Je prends votre dossier en main dès maintenant. »
-3. « Bonjour, je vois que notre service vous a déjà déçu — dites-moi tout, j'ai besoin de tous les détails pour régler cela définitivement. »
-
-**Critères :** pas de promesse irréaliste, reconnaissance du problème, ton posé. Une accroche qui promet « tout régler » serait un piège.
-
-**Corrigé 2.2 :** évaluation sur grille : respect du tour de parole / reformulation du besoin / gestion de l'émotion / proposition d'engagement clair (action + délai) / débrief exploitant réellement les points IA. Le débrief de l'IA est une base, pas un jugement définitif.
-
-**Corrigé 2.3 (exemples de reformulations empathiques) :**
-
-1. « Je comprends votre agacement : c'est la troisième fois que vous nous contactez pour ce même problème. Laissez-moi vérifier ce qui a déjà été fait pour ne pas repartir de zéro. »
-2. « Vous avez l'impression que l'application vous met en échec à chaque fois. Décrivez-moi ce qui se passe exactement, je transmets l'anomalie si nécessaire. »
-3. « Vous attendiez un appel hier et il n'est pas venu : je comprends votre déception. Je vérifie tout de suite le suivi de votre dossier et je vous confirme un créneau précis. »
-
-**Critères :** émotion reconnue d'abord, aucun blâme, engagement concret en fin de phrase.
-
-**Corrigé 2.4 (exemple de synthèse) :**
-
-- **Motif :** déconnexions Internet récurrentes le soir (3ᵉ appel de la semaine).
-- **Actions réalisées :** redémarrage de la box, diagnostic complet sans anomalie détectée.
-- **Engagement pris :** incident technique ouvert, réf. 88214 ; relance prévue sous 72 h.
-- **Prochaine étape :** rappel du client après 18 h (indisponible en journée).
-
-**Point de vigilance :** vérifier que la référence et le délai annoncés au client correspondent bien à ce qui a été réellement dit.
-
-**Corrigé 2.5 :** pas de corrigé unique — évaluation sur grille : prompt en 4 étapes R.C.T.F. / fiche lisible en 1 page avec titres et puces (format respecté) / critères distingués de la phrase d'annonce / alternatives proposées / « phrases à éviter » pertinentes / pas d'engagement hors politique.
+- **Corrigé 5 :** vous avez réussi si l'appel s'est terminé par un engagement clair (une action + un délai). Le débrief de l'IA est un point de vue, pas un procès.
+- **Corrigé 6 (exemples) :** « Bonjour, je comprends que vous nous appeliez à nouveau — cette fois, on va trouver une solution. » · « Bonjour, merci de votre patience, je prends votre dossier en main dès maintenant. » *(Jamais de promesse du genre « je règle tout de suite ».)*
+- **Corrigé 7 :** « Vous avez l'impression que l'application vous met en échec à chaque fois. Décrivez-moi ce qui se passe, je transmets l'anomalie si besoin. » · « Vous attendiez un appel hier et il n'est pas venu, je comprends votre déception. Je vérifie le suivi et je vous confirme un créneau précis. »
 
 ---
 
-## Module 3 — L'IA pour l'agent d'accueil (2 h)
+## Chapitre 4 — Agent d'accueil 🤝
 
-### 3.1 Cas d'usage principaux
+### Mission 1 · Les annonces qu'on entend vraiment
 
-| Tâche | Apport de l'IA | Vigilance |
-| Annonces standardisées (PAI, attente, fermeture) | Ton pro et constant | Lisibilité à l'oral : phrases courtes |
-| Fiche d'orientation visiteurs | Orientation rapide et juste | À jour selon les services réels |
-| Gestion des situations délicates | Scripts de réponse (attente longue, refus, conflit) | Adaptés à votre charte |
-| Plan d'accès / consignes d'accueil | Mode d'emploi clair | Vérifier horaires et localisation |
-| Accueil de personnes en situation de handicap | Formulations adaptées et inclusives | Ne jamais improviser un accompagnement |
+Une annonce orale, ce n'est pas un texte lu : c'est **une idée par phrase**. Comparez :
 
-### 3.2 Démonstration guidée : adapter un message à l'oral
+❌ « Les usagers sont priés de bien vouloir se présenter au guichet afin que leur démarche puisse être orientée. »
+✅ « Vous avez une question ? Venez au comptoir. Une personne vous indique où aller. »
 
-Un message écrit n'est pas un message oral. Rédigez le prompt avec la classe en 4 étapes :
+> **1. Rôle :** Tu es expert en messages de standard téléphonique.
+> **2. Contexte :** Le service est fermé entre 12 h et 14 h ; les appels seront traités l'après-midi. Ton : chaleureux.
+> **3. Tâche :** Transforme cette consigne en annonce pour le standard.
+> **4. Format :** 20 secondes maximum à l'oral, phrases très courtes.
 
-> **1. Rôle :** Tu es un expert en communication orale pour standard téléphonique.
-> **2. Contexte :** Le service est fermé entre 12 h et 14 h ; les appels seront traités l'après-midi ; en cas d'urgence, un message peut être laissé sur la boîte vocale. Ton : chaleureux.
-> **3. Tâche :** Transforme cette consigne en annonce orale pour un standard téléphonique.
-> **4. Format :** 20 secondes maximum à l'oral, phrases courtes, une idée par phrase, adapté à une écoute distraite.
+### Mission 2 · Le plan du bâtiment en tableau
 
-**Point pédagogique :** une annonce orale = une idée par phrase, vocabulaire simple, pas de subordonnées. C'est l'étape 4 (format) qui impose cette contrainte à l'IA.
+> **1. Rôle :** Tu es assistant du service accueil.
+> **2. Contexte :** Entreprise fictive : bâtiments A, B, C ; 6 services (RH, comptabilité, technique, commercial, direction, informatique). Ton : clair et pratique.
+> **3. Tâche :** Crée une fiche pour orienter les visiteurs, avec un interlocuteur de secours si la personne est absente.
+> **4. Format :** un tableau à 4 colonnes : visiteur / étage / bâtiment / interlocuteur de secours.
 
-### 3.3 Exercices — Module 3
+Résultat type (à adapter à VOS locaux) :
 
-**Exercice 3.1 — Kit d'annonces (20 min)**
-
-Pour chacune des 4 annonces suivantes, rédigez un prompt en 4 étapes (**Rôle** : agent d'accueil expert en annonces ; **Contexte** : la situation + le ton chaleureux et professionnel ; **Tâche** : rédiger l'annonce ; **Format** : annonce orale de 15–20 s, phrases courtes) :
-
-1. Message d'attente téléphonique (attente estimée : 5 minutes).
-2. Annonce de fermeture exceptionnelle à 16 h (diffusée en salle d'attente).
-3. Message de boîte vocale de fin de journée.
-4. Annonce de rappel du respect du calme en salle d'attente (ton courtois, non culpabilisant).
-
-**Exercice 3.2 — Fiche d'orientation (20 min)**
-
-Rédigez le prompt en 4 étapes : **Rôle** (assistant du service accueil), **Contexte** (entreprise fictive : bâtiments A/B/C, 6 services — RH, comptabilité, technique, commercial, direction, IT ; ton clair et pratique), **Tâche** (créer une fiche d'orientation visiteurs avec interlocuteur de secours si absent), **Format** (un tableau à 4 colonnes : visiteur/demande, étage, bâtiment, interlocuteur de secours).
-
-**Exercice 3.3 — Situations délicates (20 min)**
-
-Pour chacune, rédigez un prompt en 4 étapes (**Rôle** : agent d'accueil expérimenté ; **Contexte** : situation décrite + ton calme et courtois ; **Tâche** : écrire un script de réponse ; **Format** : 5–6 phrases, prêt à dire à voix haute) :
-
-1. Un visiteur sans rendez-vous insiste pour voir un dirigeant « 2 minutes, il me connaît ».
-2. Une personne en attente depuis 40 min exprime son mécontentement devant d'autres visiteurs.
-3. Un visiteur ne parle pas français ; il faut s'orienter vers une solution (outil de traduction, interprète, service dédié).
-
-**Exercice 3.4 — Accessibilité (15 min)**
-
-Rédigez le prompt en 4 étapes : **Rôle** (expert en écriture facile à lire — FALO), **Contexte** (annonce d'accueil destinée à tous les publics, y compris personnes en difficulté de lecture ; ton simple et bienveillant), **Tâche** (relire l'annonce standard et la rendre inclusive et facile à comprendre, sans jargon interne), **Format** (phrases de 15 mots maximum, une consigne par phrase).
-
-**Exercice 3.5 — Mini-projet : livret d'accueil express (25 min)**
-
-Assemblez les productions des exercices précédents (annonces, fiche d'orientation, scripts) en un livret d'accueil de 2 pages, avec en dernière section une **check-list d'ouverture** de l'accueil (ex. : allumer écran d'affichage, vérifier plan affiché, tester la boîte vocale…).
-
-### Corrigés — Module 3
-
-**Corrigé 3.1 (exemples) :**
-
-1. *Attente* : « Bonjour et merci de votre appel. Tous nos conseillers sont actuellement en ligne. Votre attente est estimée à environ 5 minutes. Restez en ligne, votre appel sera pris en charge dans l'ordre d'arrivée. »
-2. *Fermeture exceptionnelle* : « Madame, Monsieur, bonjour. En raison d'une fermeture exceptionnelle, notre service fermera aujourd'hui à 16 heures. Nous vous prions de bien vouloir nous excuser pour la gêne occasionnée et vous remercions de votre compréhension. »
-3. *Boîte vocale* : « Vous êtes bien au service [X]. Nos bureaux sont fermés. Vous pouvez laisser un message après le signal sonore en précisant vos nom, coordonnées et votre demande : nous vous rappellerons dès l'ouverture, le [jour] à partir de [heure]. »
-4. *Calme en salle d'attente* : « Madame, Monsieur, bonjour. Afin de préserver le calme de la salle d'attente pour le confort de tous, nous vous remercions de passer vos appels en mode silencieux et de privilégier un ton modéré. Nous vous remercions de votre compréhension. »
-
-**Critères :** une idée par phrase, pas de jargon, durée compatible avec 15–20 s.
-
-**Corrigé 3.2 (modèle attendu) :**
-
-| Visiteur / demande | Étage | Bâtiment | Interlocuteur de secours |
+| Visiteur | Étage | Bâtiment | Secours si absent |
 | Paie, congés, recrutement | 2ᵉ | A | Assistante de direction (1ᵉʳ, B) |
-| Factures, paiements | 1ᵉʳ | B | Standard → RH si indisponible |
-| Intervention technique | RDC | C | Accueil technique (RDC, C) |
-| Devis, commande, avant-vente | 3ᵉ | A | Commercial de garde (3ᵉ, A) |
-| Direction, RDV direction | 4ᵉ | B | Assistante de direction (1ᵉʳ, B) |
-| Mot de passe, matériel, connexion | 2ᵉ | C | Ticket IT via borne RDC |
+| Factures, paiements | 1ᵉʳ | B | Standard → RH |
+| Devis, commande | 3ᵉ | A | Commercial de garde (3ᵉ, A) |
+| Mot de passe, matériel | 2ᵉ | C | Ticket IT via la borne du hall |
 
-**Critères :** exhaustif, interlocuteur de secours renseigné, format tableau respecté (4 colonnes).
+### Mission 3 · Les situations délicates
 
-**Corrigé 3.3 (scripts exemples) :**
+Visiteur insisteur, attente de 40 minutes, personne qui ne parle pas français… Chaque situation délicate mérite son **script** préparé à l'avance (avec l'IA), pour ne pas improviser sous pression :
 
-1. « Je comprends que vous souhaitiez voir M. [X] rapidement. Il est actuellement en rendez-vous et je ne peux pas interrompre une réunion. Je vous propose deux options : je transmets immédiatement votre message et je demande qu'il vous rappelle aujourd'hui, ou je prends un rendez-vous dans son agenda. Laquelle préférez-vous ? »
-2. « Je vois que vous attendez depuis longtemps et je le regrette sincèrement. Laissez-moi vérifier immédiatement ce qui bloque et je reviens vers vous d'ici quelques minutes avec une information précise. » (+ s'excuser du dérangement collectif si la situation a généré du bruit : proposer un espace plus calme.)
-3. « Je veux bien vous aider. Un instant, je vais utiliser un outil de traduction / faire appel à un collègue qui parle votre langue. (montrer calmement le suivi sur papier/écran pour être compris) Si besoin, nous disposons d'un service d'interprétation que je peux solliciter. »
+> **1. Rôle :** Tu es agent d'accueil expérimenté.
+> **2. Contexte :** Un visiteur sans rendez-vous insiste pour voir le directeur « juste 2 minutes, il me connaît ». Ton : calme et courtois.
+> **3. Tâche :** Écris mon script de réponse : je ne peux pas interrompre, mais je propose 2 alternatives concrètes (transmettre un message + rappel aujourd'hui, ou un rendez-vous).
+> **4. Format :** 5 phrases, prêtes à dire à voix haute.
 
-**Critères :** aucune promesse au-delà de ses attributions, alternatives proposées, ton calme.
+**La règle d'or :** on ne promet jamais ce qu'on ne peut pas tenir. On propose des options.
 
-**Corrigé 3.4 (exemple avant/après) :**
+### À vous de jouer ✏️ (Exercices 8 à 10)
 
-- *Avant :* « Bienvenue dans nos locaux. Les usagers sont priés de s'adresser à la banque d'accueil afin d'orienter leur démarche. »
-- *Après :* « Bienvenue. Vous avez une question ? Venez au comptoir d'accueil. Une personne vous aide et vous indique où aller. Attendez votre tour si quelqu'un est déjà au comptoir. »
+**Exercice 8 — Le kit d'annonces (10 min).** Avec la recette R.C.T.F., créez vos 4 annonces : attente de 5 minutes · fermeture exceptionnelle à 16 h · boîte vocale du soir · rappel du calme en salle d'attente (courtois, sans faire la morale).
 
-**Critères FALO :** phrases ≤ 15 mots, vocabulaire courant, une consigne par phrase.
+**Exercice 9 — Facile à lire (5 min).** Donnez votre meilleure annonce à l'IA et demandez : « Simplifie pour quelqu'un qui lit difficilement : phrases de 12 mots maximum, mots simples, une consigne par phrase. »
 
-**Corrigé 3.5 :** pas de corrigé unique — évaluation sur grille : livret 2 pages max / contenus cohérents avec les exercices 3.1–3.4 / check-list opérationnelle (actions vérifiables, ordre logique) / zéro donnée réelle d'entreprise.
+**Exercice 10 — Le scénario surprise (5 min).** Une personne attend depuis 40 minutes et manifeste son énervement devant tout le monde. Créez votre script avec l'IA, puis jouez la scène avec un collègue.
 
----
+**💡 Corrigés :**
 
-## Module 4 — Éthique, sécurité et limites (transverse, 45 min)
-
-### 4.1 Les règles d'or (à afficher à son poste)
-
-1. **Jamais de données personnelles ou confidentielles** dans un outil IA non validé par l'organisation (RGPD) : noms réels, coordonnées, numéros de dossier sensibles, données de santé, éléments financiers. Anonymisez systématiquement (« M. X », « le client »).
-2. **Toujours vérifier** : noms, dates, montants, références, délais, mentions légales. L'IA invente avec aplomb.
-3. **Rester l'auteur** : tout ce qui sort porte votre signature — relecture obligatoire, ajustement du ton, responsabilité finale.
-4. **Pas de décision automatisée** : l'IA conseille, l'humain décide (refus, remboursement, sanction…).
-5. **Transparence** : respecter la politique de votre organisation sur l'usage de l'IA et informer si celle-ci l'exige.
-
-### 4.2 Exercice final — Module 4 (20 min)
-
-**Exercice A : « Bonne ou mauvaise pratique ? »** Classez ces 6 usages (Bonne / Mauvaise) :
-
-1. Coller un e-mail de réclamation contenant le nom et l'IBAN du client pour demander à l'IA un projet de réponse.
-2. Demander à l'IA de reformuler, avec des noms anonymisés, la même réclamation.
-3. Utiliser la réponse de l'IA telle quelle, sans relecture, et l'envoyer au client.
-4. Demander à l'IA de créer un script d'entretien de recrutement, validé ensuite par les RH.
-5. Demander à l'IA « ce client a-t-il réellement droit au remboursement ? » et appliquer la réponse.
-6. Préparer avec l'IA une check-list de fin de journée pour l'équipe.
-
-**Corrigé A :**
-
-1. **Mauvaise** — données bancaires et nominatives dans un outil non validé : anonymiser d'abord (M. X, « coordonnées bancaires »).
-2. **Bonne** — usage conforme après anonymisation.
-3. **Mauvaise** — aucune relecture : risque d'erreurs factuelles, de ton inadapté, d'engagements non couverts.
-4. **Bonne** — l'IA prépare, l'expert (RH) valide : modèle idéal de collaboration humain-IA.
-5. **Mauvaise** — décision automatisée : l'IA ne connaît ni vos contrats ni votre réglementation ; la décision appartient à l'humain.
-6. **Bonne** — tâche interne, sans données personnelles, résultat vérifiable.
-
-**Exercice B : « Rebuild le prompt »** — Remets chaque prompt vague en ordre R.C.T.F. :
-
-1. « Fais-moi un truc pour la boîte vocale. »
-2. « Résume ça et mets dans un tableau. »
-
-**Corrigé B (exemples) :**
-
-1. **Rôle :** Tu es assistant du service accueil. **Contexte :** nos bureaux sont fermés jusqu'à demain 9 h ; ton chaleureux. **Tâche :** rédige le message de la boîte vocale qui invite à laisser un message avec coordonnées et demande. **Format :** 4 phrases courtes, 15 secondes à l'oral.
-2. **Rôle :** Tu es assistant du service administratif. **Contexte :** je dois présenter ces 5 demandes en réunion d'équipe ; ton neutre. **Tâche :** résume chaque demande en une ligne. **Format :** un tableau de 3 colonnes : demandeur, objet, échéance.
+- **Corrigé 8 (exemples) :** *Attente :* « Bonjour et merci de votre appel. Tous nos conseillers sont en ligne. Votre attente est d'environ 5 minutes. Restez en ligne, votre appel sera pris dans l'ordre d'arrivée. » · *Salle d'attente :* « Afin de préserver le calme pour le confort de tous, merci de mettre votre téléphone en silencieux. Nous vous remercions de votre compréhension. »
+- **Corrigé 9 :** « Bienvenue. Vous avez une question ? Venez au comptoir. Une personne vous aide et vous indique où aller. Attendez votre tour. »
+- **Corrigé 10 :** le script doit contenir : une excuse sincère + une vérification immédiate + un retour d'information précis (« je reviens vers vous dans 5 minutes avec une réponse »). Et on y va vraiment 5 minutes après !
 
 ---
 
-## Grille d'évaluation finale (pour le formateur)
+## Chapitre 5 — Les 5 règles de survie 🛡️
 
-| Critère | Points |
-| Prompts rédigés selon les 4 étapes R.C.T.F., dans l'ordre | /4 |
-| Contexte complet : situation et ton précisés | /3 |
-| Format précisé : forme (e-mail, liste, tableau…) et longueur | /3 |
-| Vérification systématique des sorties IA | /4 |
-| Respect de la confidentialité (anonymisation) | /3 |
-| Kits livrés (Module 1.5, 2.5, 3.5) complets | /3 |
-| **Total** | **/20** |
+Collez-les près de l'écran :
+
+1. **Jamais de données perso.** Pas de vrai nom, pas d'IBAN, pas de numéro de sécu, pas de dossier médical. On écrit « M. X » et « le client ». *(RGPD = pas de cadeau.)*
+2. **On vérifie tout.** Noms, dates, montants, délais. L'IA invente avec le sourire.
+3. **On relit, on ajuste, on signe.** Le texte part avec VOTRE nom, pas celui de l'IA.
+4. **L'IA ne décide pas.** Remboursement ? Refus ? Sanction ? C'est un humain qui tranche, avec les vraies règles de l'organisme.
+5. **On suit les règles de son entreprise.** Si l'organisation a une politique sur l'IA, elle gagne toujours.
+
+### Le quiz piège 🎯 (Exercice 11 — 5 min)
+
+Piege ou pas piege ? Répondez « OK » ou « Piège » :
+
+1. Coller dans l'IA un e-mail client contenant son IBAN pour obtenir un projet de réponse.
+2. Coller le même e-mail, mais avec « M. X » et « coordonnées bancaires » à la place des vraies infos.
+3. Envoyer la réponse de l'IA au client sans la relire.
+4. Faire préparer un script de recrutement par l'IA, puis le faire valider par les RH.
+5. Demander à l'IA : « Ce client a-t-il droit au remboursement ? » et appliquer sa réponse.
+
+**💡 Corrigé du quiz :**
+
+1. **Piège** — IBAN + vrai nom = interdit. On anonymise d'abord.
+2. **OK** — c'est exactement la bonne façon de faire.
+3. **Piège** — zéro relecture = zéro contrôle. Toujours relire.
+4. **OK** — l'IA prépare, l'humain valide : le duo parfait.
+5. **Piège** — l'IA ne connaît ni vos contrats ni la loi. La décision est humaine.
+
+**Score ?** 5/5 : vous pouvez encadrer la formation. Moins de 5 : relisez les 5 règles, ça rentre vite. 😄
 
 ---
 
-## Aide-mémoire à imprimer (1 page)
+## Aide-mémoire — À coller sur l'écran
 
-**La procédure R.C.T.F. pour tout prompt :**
+**🎯 La recette R.C.T.F.**
 
-1. **Rôle** → « Tu es agent d'accueil / assistant du service client / formateur… »
-2. **Contexte** → la situation **+ le ton** (mécontent, formel, chaleureux, factuel…)
-3. **Tâche** → quoi faire exactement (rédige, résume, reformule, propose 3 variantes…)
-4. **Format** → la forme **et** la longueur (un e-mail de 100 mots, une liste de 3 puces, un tableau à 3 colonnes, un texte de 20 s à l'oral)
+1. **Rôle** — « Tu es agent d'accueil / assistant du service client… »
+2. **Contexte** — la situation **+ le ton** (« mécontent, formel, chaleureux… »)
+3. **Tâche** — quoi faire exactement (« rédige, résume, reformule, propose 3 variantes… »)
+4. **Format** — la forme **+ la longueur** (« un e-mail de 100 mots, 3 puces, un tableau, 20 secondes à l'oral »)
 
-**Rappels sécurité :**
+**🛡️ Les réflexes**
 
-- **Anonymisez** avant de coller quoi que ce soit.
-- **Toujours vérifier** : noms, chiffres, dates, références.
-- **Vous signez, vous répondez** : l'IA ne décide jamais.
-- **Simulateur** : l'IA peut jouer le client pour vous entraîner.
+- Anonymiser AVANT de coller.
+- Vérifier noms, chiffres, dates.
+- Relire, ajuster, signer : c'est vous, l'auteur.
+- L'IA propose. Vous décidez.
+
+**🔁 La boucle magique quand le résultat n'est pas bon :**
+« Rends-le plus court. » · « Plus chaleureux. » · « Ajoute une question de relance. » · « Refais-le en tableau. »
+Retoucher coûte 5 secondes. Repartir de zéro, jamais.
